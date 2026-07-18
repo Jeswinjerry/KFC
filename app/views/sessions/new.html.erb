@@ -1,0 +1,33 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="kfc-logo">
+      <h1>KFC</h1>
+      <p class="tagline">It's Finger Lickin' Good</p>
+    </div>
+
+    <h2>Sign In</h2>
+
+    <% if flash[:alert] %>
+      <div class="alert alert-danger"><%= flash[:alert] %></div>
+    <% end %>
+
+    <%= form_with url: login_path, method: :post, local: true do |f| %>
+      <div class="mb-3">
+        <%= label_tag :email, "Email", class: "form-label" %>
+        <%= email_field_tag :email, params[:email], class: "form-control", placeholder: "Enter your email", required: true, autofocus: true %>
+      </div>
+
+      <div class="mb-3">
+        <%= label_tag :password, "Password", class: "form-label" %>
+        <%= password_field_tag :password, nil, class: "form-control", placeholder: "Enter your password", required: true %>
+      </div>
+
+      <%= submit_tag "Log In", class: "btn btn-kfc w-100" %>
+    <% end %>
+
+    <p class="auth-footer">
+      Don't have an account?
+      <%= link_to "Create one", new_user_path %>
+    </p>
+  </div>
+</div>

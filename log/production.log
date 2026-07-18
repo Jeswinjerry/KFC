@@ -1,0 +1,120 @@
+W, [2026-07-14T20:08:01.481039 #49777]  WARN -- : You are running SQLite in production, this is generally not recommended. You can disable this warning by setting "config.active_record.sqlite3_production_warning=false".
+I, [2026-07-14T20:08:09.853732 #49777]  INFO -- : [81fff10b-138f-40c6-ab59-69033235a872] Started GET "/" for 127.0.0.1 at 2026-07-14 20:08:09 +0530
+I, [2026-07-14T20:08:09.856631 #49777]  INFO -- : [81fff10b-138f-40c6-ab59-69033235a872] Processing by HomeController#index as HTML
+I, [2026-07-14T20:08:09.866891 #49777]  INFO -- : [81fff10b-138f-40c6-ab59-69033235a872] Redirected to http://0.0.0.0:3000/login
+I, [2026-07-14T20:08:09.867170 #49777]  INFO -- : [81fff10b-138f-40c6-ab59-69033235a872] Filter chain halted as :require_login rendered or redirected
+I, [2026-07-14T20:08:09.867453 #49777]  INFO -- : [81fff10b-138f-40c6-ab59-69033235a872] Completed 302 Found in 11ms (ActiveRecord: 0.0ms | Allocations: 788)
+I, [2026-07-14T20:08:09.877108 #49777]  INFO -- : [b59c55c0-01f1-4ea0-9e54-466aabc4f948] Started GET "/login" for 127.0.0.1 at 2026-07-14 20:08:09 +0530
+I, [2026-07-14T20:08:09.879458 #49777]  INFO -- : [b59c55c0-01f1-4ea0-9e54-466aabc4f948] Processing by SessionsController#new as HTML
+I, [2026-07-14T20:08:09.892224 #49777]  INFO -- : [b59c55c0-01f1-4ea0-9e54-466aabc4f948]   Rendered sessions/new.html.erb within layouts/application (Duration: 5.1ms | Allocations: 1307)
+I, [2026-07-14T20:08:09.894993 #49777]  INFO -- : [b59c55c0-01f1-4ea0-9e54-466aabc4f948]   Rendered layout layouts/application.html.erb (Duration: 8.0ms | Allocations: 1915)
+I, [2026-07-14T20:08:09.895527 #49777]  INFO -- : [b59c55c0-01f1-4ea0-9e54-466aabc4f948] Completed 500 Internal Server Error in 16ms (ActiveRecord: 0.0ms | Allocations: 3489)
+F, [2026-07-14T20:08:09.898131 #49777] FATAL -- : [b59c55c0-01f1-4ea0-9e54-466aabc4f948]   
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948] ActionView::Template::Error (The asset "application.css" is not present in the asset pipeline.
+):
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]      6:     <%= csrf_meta_tags %>
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]      7:     <%= csp_meta_tag %>
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]      8: 
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]      9:     <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]     10:     <%= javascript_include_tag "application", "data-turbo-track": "reload", type: "module" %>
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]     11:   </head>
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]     12: 
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948]   
+[b59c55c0-01f1-4ea0-9e54-466aabc4f948] app/views/layouts/application.html.erb:9
+W, [2026-07-14T20:15:57.909332 #50412]  WARN -- : You are running SQLite in production, this is generally not recommended. You can disable this warning by setting "config.active_record.sqlite3_production_warning=false".
+W, [2026-07-14T20:28:46.446575 #51186]  WARN -- : You are running SQLite in production, this is generally not recommended. You can disable this warning by setting "config.active_record.sqlite3_production_warning=false".
+I, [2026-07-14T20:28:46.537653 #51186]  INFO -- : Migrating to CreateUsers (20260714105003)
+W, [2026-07-14T20:29:09.493624 #51227]  WARN -- : You are running SQLite in production, this is generally not recommended. You can disable this warning by setting "config.active_record.sqlite3_production_warning=false".
+I, [2026-07-14T20:30:00.400759 #51227]  INFO -- : [dd56b756-5366-4915-96c9-26b50c4cac67] Started GET "/" for 127.0.0.1 at 2026-07-14 20:30:00 +0530
+I, [2026-07-14T20:30:00.403799 #51227]  INFO -- : [dd56b756-5366-4915-96c9-26b50c4cac67] Processing by HomeController#index as HTML
+I, [2026-07-14T20:30:00.416143 #51227]  INFO -- : [dd56b756-5366-4915-96c9-26b50c4cac67] Redirected to http://0.0.0.0:3000/login
+I, [2026-07-14T20:30:00.416684 #51227]  INFO -- : [dd56b756-5366-4915-96c9-26b50c4cac67] Filter chain halted as :require_login rendered or redirected
+I, [2026-07-14T20:30:00.417255 #51227]  INFO -- : [dd56b756-5366-4915-96c9-26b50c4cac67] Completed 302 Found in 13ms (ActiveRecord: 0.0ms | Allocations: 964)
+I, [2026-07-14T20:30:00.425414 #51227]  INFO -- : [765d042d-21c8-4fa5-a23d-9be800ea1fd5] Started GET "/login" for 127.0.0.1 at 2026-07-14 20:30:00 +0530
+I, [2026-07-14T20:30:00.427240 #51227]  INFO -- : [765d042d-21c8-4fa5-a23d-9be800ea1fd5] Processing by SessionsController#new as HTML
+I, [2026-07-14T20:30:00.437523 #51227]  INFO -- : [765d042d-21c8-4fa5-a23d-9be800ea1fd5]   Rendered sessions/new.html.erb within layouts/application (Duration: 4.6ms | Allocations: 1272)
+I, [2026-07-14T20:30:00.441147 #51227]  INFO -- : [765d042d-21c8-4fa5-a23d-9be800ea1fd5]   Rendered layout layouts/application.html.erb (Duration: 8.3ms | Allocations: 2201)
+I, [2026-07-14T20:30:00.441591 #51227]  INFO -- : [765d042d-21c8-4fa5-a23d-9be800ea1fd5] Completed 200 OK in 14ms (Views: 10.4ms | ActiveRecord: 0.0ms | Allocations: 3765)
+I, [2026-07-14T20:30:00.464872 #51227]  INFO -- : [0a5b8ca9-99ad-4734-a9cd-957873aef1ab] Started GET "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css" for 127.0.0.1 at 2026-07-14 20:30:00 +0530
+F, [2026-07-14T20:30:00.465957 #51227] FATAL -- : [0a5b8ca9-99ad-4734-a9cd-957873aef1ab]   
+[0a5b8ca9-99ad-4734-a9cd-957873aef1ab] ActionController::RoutingError (No route matches [GET] "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css"):
+[0a5b8ca9-99ad-4734-a9cd-957873aef1ab]   
+I, [2026-07-14T20:30:00.470459 #51227]  INFO -- : [f445886f-8960-4e3c-8ded-c8da565fc05a] Started GET "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js" for 127.0.0.1 at 2026-07-14 20:30:00 +0530
+F, [2026-07-14T20:30:00.471369 #51227] FATAL -- : [f445886f-8960-4e3c-8ded-c8da565fc05a]   
+[f445886f-8960-4e3c-8ded-c8da565fc05a] ActionController::RoutingError (No route matches [GET] "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js"):
+[f445886f-8960-4e3c-8ded-c8da565fc05a]   
+W, [2026-07-14T20:31:39.802395 #51530]  WARN -- : You are running SQLite in production, this is generally not recommended. You can disable this warning by setting "config.active_record.sqlite3_production_warning=false".
+I, [2026-07-14T20:31:42.507541 #51530]  INFO -- : [b4d1f18b-bbe5-4b29-928b-6989b0f4979d] Started GET "/login" for 127.0.0.1 at 2026-07-14 20:31:42 +0530
+I, [2026-07-14T20:31:42.510163 #51530]  INFO -- : [b4d1f18b-bbe5-4b29-928b-6989b0f4979d] Processing by SessionsController#new as HTML
+I, [2026-07-14T20:31:42.528162 #51530]  INFO -- : [b4d1f18b-bbe5-4b29-928b-6989b0f4979d]   Rendered sessions/new.html.erb within layouts/application (Duration: 6.4ms | Allocations: 1328)
+I, [2026-07-14T20:31:42.532279 #51530]  INFO -- : [b4d1f18b-bbe5-4b29-928b-6989b0f4979d]   Rendered layout layouts/application.html.erb (Duration: 10.8ms | Allocations: 2263)
+I, [2026-07-14T20:31:42.533067 #51530]  INFO -- : [b4d1f18b-bbe5-4b29-928b-6989b0f4979d] Completed 200 OK in 23ms (Views: 14.5ms | ActiveRecord: 0.0ms | Allocations: 4189)
+I, [2026-07-14T20:31:42.554762 #51530]  INFO -- : [101afcfc-cbc4-4216-90c7-40efd0108eb0] Started GET "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css" for 127.0.0.1 at 2026-07-14 20:31:42 +0530
+F, [2026-07-14T20:31:42.555977 #51530] FATAL -- : [101afcfc-cbc4-4216-90c7-40efd0108eb0]   
+[101afcfc-cbc4-4216-90c7-40efd0108eb0] ActionController::RoutingError (No route matches [GET] "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css"):
+[101afcfc-cbc4-4216-90c7-40efd0108eb0]   
+I, [2026-07-14T20:31:42.558436 #51530]  INFO -- : [ecbf87fe-c4a0-4fef-9ccf-d40da0afa408] Started GET "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js" for 127.0.0.1 at 2026-07-14 20:31:42 +0530
+F, [2026-07-14T20:31:42.559251 #51530] FATAL -- : [ecbf87fe-c4a0-4fef-9ccf-d40da0afa408]   
+[ecbf87fe-c4a0-4fef-9ccf-d40da0afa408] ActionController::RoutingError (No route matches [GET] "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js"):
+[ecbf87fe-c4a0-4fef-9ccf-d40da0afa408]   
+I, [2026-07-14T20:31:43.959784 #51530]  INFO -- : [a73e452b-f4a0-406e-b7c3-cc189a63eb2d] Started GET "/login" for 127.0.0.1 at 2026-07-14 20:31:43 +0530
+I, [2026-07-14T20:31:43.962122 #51530]  INFO -- : [a73e452b-f4a0-406e-b7c3-cc189a63eb2d] Processing by SessionsController#new as HTML
+I, [2026-07-14T20:31:43.966920 #51530]  INFO -- : [a73e452b-f4a0-406e-b7c3-cc189a63eb2d]   Rendered sessions/new.html.erb within layouts/application (Duration: 2.3ms | Allocations: 502)
+I, [2026-07-14T20:31:43.969140 #51530]  INFO -- : [a73e452b-f4a0-406e-b7c3-cc189a63eb2d]   Rendered layout layouts/application.html.erb (Duration: 4.5ms | Allocations: 848)
+I, [2026-07-14T20:31:43.969963 #51530]  INFO -- : [a73e452b-f4a0-406e-b7c3-cc189a63eb2d] Completed 200 OK in 8ms (Views: 5.8ms | ActiveRecord: 0.0ms | Allocations: 1334)
+I, [2026-07-14T20:31:43.997744 #51530]  INFO -- : [ec91f8a9-c449-45d7-8989-647a672cf421] Started GET "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css" for 127.0.0.1 at 2026-07-14 20:31:43 +0530
+F, [2026-07-14T20:31:44.000182 #51530] FATAL -- : [ec91f8a9-c449-45d7-8989-647a672cf421]   
+[ec91f8a9-c449-45d7-8989-647a672cf421] ActionController::RoutingError (No route matches [GET] "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css"):
+[ec91f8a9-c449-45d7-8989-647a672cf421]   
+I, [2026-07-14T20:31:44.004407 #51530]  INFO -- : [a0332a69-b93d-471b-80d1-cccc86aaa4c5] Started GET "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js" for 127.0.0.1 at 2026-07-14 20:31:44 +0530
+F, [2026-07-14T20:31:44.006856 #51530] FATAL -- : [a0332a69-b93d-471b-80d1-cccc86aaa4c5]   
+[a0332a69-b93d-471b-80d1-cccc86aaa4c5] ActionController::RoutingError (No route matches [GET] "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js"):
+[a0332a69-b93d-471b-80d1-cccc86aaa4c5]   
+I, [2026-07-14T20:31:44.157232 #51530]  INFO -- : [5a3d3fe3-31c1-470c-847c-5c7b92109580] Started GET "/login" for 127.0.0.1 at 2026-07-14 20:31:44 +0530
+I, [2026-07-14T20:31:44.159313 #51530]  INFO -- : [5a3d3fe3-31c1-470c-847c-5c7b92109580] Processing by SessionsController#new as HTML
+I, [2026-07-14T20:31:44.165774 #51530]  INFO -- : [5a3d3fe3-31c1-470c-847c-5c7b92109580]   Rendered sessions/new.html.erb within layouts/application (Duration: 2.8ms | Allocations: 502)
+I, [2026-07-14T20:31:44.168206 #51530]  INFO -- : [5a3d3fe3-31c1-470c-847c-5c7b92109580]   Rendered layout layouts/application.html.erb (Duration: 5.4ms | Allocations: 848)
+I, [2026-07-14T20:31:44.168910 #51530]  INFO -- : [5a3d3fe3-31c1-470c-847c-5c7b92109580] Completed 200 OK in 9ms (Views: 7.1ms | ActiveRecord: 0.0ms | Allocations: 1267)
+I, [2026-07-14T20:31:44.198433 #51530]  INFO -- : [8a5f5f8a-a337-4974-88e2-7698ffd8105e] Started GET "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css" for 127.0.0.1 at 2026-07-14 20:31:44 +0530
+F, [2026-07-14T20:31:44.200676 #51530] FATAL -- : [8a5f5f8a-a337-4974-88e2-7698ffd8105e]   
+[8a5f5f8a-a337-4974-88e2-7698ffd8105e] ActionController::RoutingError (No route matches [GET] "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css"):
+[8a5f5f8a-a337-4974-88e2-7698ffd8105e]   
+I, [2026-07-14T20:31:44.212006 #51530]  INFO -- : [46285b86-23e8-478e-a8e6-44214825775a] Started GET "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js" for 127.0.0.1 at 2026-07-14 20:31:44 +0530
+F, [2026-07-14T20:31:44.213877 #51530] FATAL -- : [46285b86-23e8-478e-a8e6-44214825775a]   
+[46285b86-23e8-478e-a8e6-44214825775a] ActionController::RoutingError (No route matches [GET] "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js"):
+[46285b86-23e8-478e-a8e6-44214825775a]   
+I, [2026-07-14T20:36:51.414552 #51530]  INFO -- : [983c8ade-d609-4a13-977f-77a37756b392] Started GET "/" for 127.0.0.1 at 2026-07-14 20:36:51 +0530
+I, [2026-07-14T20:36:51.421747 #51530]  INFO -- : [983c8ade-d609-4a13-977f-77a37756b392] Processing by HomeController#index as HTML
+I, [2026-07-14T20:36:51.423906 #51530]  INFO -- : [983c8ade-d609-4a13-977f-77a37756b392] Redirected to http://0.0.0.0:3000/login
+I, [2026-07-14T20:36:51.424184 #51530]  INFO -- : [983c8ade-d609-4a13-977f-77a37756b392] Filter chain halted as :require_login rendered or redirected
+I, [2026-07-14T20:36:51.424392 #51530]  INFO -- : [983c8ade-d609-4a13-977f-77a37756b392] Completed 302 Found in 2ms (ActiveRecord: 0.0ms | Allocations: 536)
+I, [2026-07-14T20:36:51.435200 #51530]  INFO -- : [5b6c0e29-7d5c-4b20-a373-fd1ef40b17c4] Started GET "/login" for 127.0.0.1 at 2026-07-14 20:36:51 +0530
+I, [2026-07-14T20:36:51.436860 #51530]  INFO -- : [5b6c0e29-7d5c-4b20-a373-fd1ef40b17c4] Processing by SessionsController#new as HTML
+I, [2026-07-14T20:36:51.441143 #51530]  INFO -- : [5b6c0e29-7d5c-4b20-a373-fd1ef40b17c4]   Rendered sessions/new.html.erb within layouts/application (Duration: 2.0ms | Allocations: 511)
+I, [2026-07-14T20:36:51.443249 #51530]  INFO -- : [5b6c0e29-7d5c-4b20-a373-fd1ef40b17c4]   Rendered layout layouts/application.html.erb (Duration: 4.2ms | Allocations: 861)
+I, [2026-07-14T20:36:51.443918 #51530]  INFO -- : [5b6c0e29-7d5c-4b20-a373-fd1ef40b17c4] Completed 200 OK in 7ms (Views: 5.3ms | ActiveRecord: 0.0ms | Allocations: 1310)
+I, [2026-07-14T20:36:51.465754 #51530]  INFO -- : [27e015f0-f06d-405b-8e5a-72cb06cd4f77] Started GET "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css" for 127.0.0.1 at 2026-07-14 20:36:51 +0530
+F, [2026-07-14T20:36:51.467197 #51530] FATAL -- : [27e015f0-f06d-405b-8e5a-72cb06cd4f77]   
+[27e015f0-f06d-405b-8e5a-72cb06cd4f77] ActionController::RoutingError (No route matches [GET] "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css"):
+[27e015f0-f06d-405b-8e5a-72cb06cd4f77]   
+I, [2026-07-14T20:36:51.473151 #51530]  INFO -- : [ea3eeb41-a846-4548-aa43-fb5389455f55] Started GET "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js" for 127.0.0.1 at 2026-07-14 20:36:51 +0530
+F, [2026-07-14T20:36:51.474029 #51530] FATAL -- : [ea3eeb41-a846-4548-aa43-fb5389455f55]   
+[ea3eeb41-a846-4548-aa43-fb5389455f55] ActionController::RoutingError (No route matches [GET] "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js"):
+[ea3eeb41-a846-4548-aa43-fb5389455f55]   
+I, [2026-07-14T20:36:56.693571 #51530]  INFO -- : [aa364d6f-0918-43b1-8c60-bc5f350b98e6] Started GET "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css" for 127.0.0.1 at 2026-07-14 20:36:56 +0530
+F, [2026-07-14T20:36:56.694473 #51530] FATAL -- : [aa364d6f-0918-43b1-8c60-bc5f350b98e6]   
+[aa364d6f-0918-43b1-8c60-bc5f350b98e6] ActionController::RoutingError (No route matches [GET] "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css"):
+[aa364d6f-0918-43b1-8c60-bc5f350b98e6]   
+I, [2026-07-14T20:37:01.279525 #51530]  INFO -- : [0bfb7fc6-49bd-486d-9a8b-183e6dd93aa9] Started GET "/login" for 127.0.0.1 at 2026-07-14 20:37:01 +0530
+I, [2026-07-14T20:37:01.281657 #51530]  INFO -- : [0bfb7fc6-49bd-486d-9a8b-183e6dd93aa9] Processing by SessionsController#new as HTML
+I, [2026-07-14T20:37:01.286978 #51530]  INFO -- : [0bfb7fc6-49bd-486d-9a8b-183e6dd93aa9]   Rendered sessions/new.html.erb within layouts/application (Duration: 2.5ms | Allocations: 502)
+I, [2026-07-14T20:37:01.289556 #51530]  INFO -- : [0bfb7fc6-49bd-486d-9a8b-183e6dd93aa9]   Rendered layout layouts/application.html.erb (Duration: 5.2ms | Allocations: 848)
+I, [2026-07-14T20:37:01.290634 #51530]  INFO -- : [0bfb7fc6-49bd-486d-9a8b-183e6dd93aa9] Completed 200 OK in 9ms (Views: 7.0ms | ActiveRecord: 0.0ms | Allocations: 1261)
+I, [2026-07-14T20:37:01.340807 #51530]  INFO -- : [d0aca92a-369f-446a-91f6-4a5062c724c3] Started GET "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css" for 127.0.0.1 at 2026-07-14 20:37:01 +0530
+F, [2026-07-14T20:37:01.344138 #51530] FATAL -- : [d0aca92a-369f-446a-91f6-4a5062c724c3]   
+[d0aca92a-369f-446a-91f6-4a5062c724c3] ActionController::RoutingError (No route matches [GET] "/assets/application-c88dee41953660bdd4dbb5150024894405f6b93d84c878c0ea031e26e81c6501.css"):
+[d0aca92a-369f-446a-91f6-4a5062c724c3]   
+I, [2026-07-14T20:37:01.372651 #51530]  INFO -- : [0fb847a8-8e6d-4719-bdef-9f76d5456686] Started GET "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js" for 127.0.0.1 at 2026-07-14 20:37:01 +0530
+F, [2026-07-14T20:37:01.374803 #51530] FATAL -- : [0fb847a8-8e6d-4719-bdef-9f76d5456686]   
+[0fb847a8-8e6d-4719-bdef-9f76d5456686] ActionController::RoutingError (No route matches [GET] "/assets/application-ec542a9e363b97157ae594187b1491139e47487c914e0935bcf25d3f8ff0c5ed.js"):
+[0fb847a8-8e6d-4719-bdef-9f76d5456686]   

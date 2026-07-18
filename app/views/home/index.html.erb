@@ -1,0 +1,28 @@
+<div class="dashboard">
+  <nav class="navbar navbar-kfc">
+    <div class="container-fluid">
+      <span class="kfc-brand">KFC</span>
+      <div class="d-flex align-items-center gap-3">
+        <span class="text-white"><%= current_user.name %> (<%= current_user.code %>)</span>
+        <%= button_to "Logout", logout_path, method: :delete, class: "btn btn-outline-light btn-sm" %>
+      </div>
+    </div>
+  </nav>
+
+  <main class="dashboard-content">
+    <h1>Welcome to KFC</h1>
+    <p class="text-muted mb-4">Hello, <strong><%= current_user.name %></strong>!</p>
+
+    <div class="user-info-card">
+      <h3>Your Profile</h3>
+      <dl>
+        <dt>Name</dt>
+        <dd><%= current_user.name %></dd>
+        <dt>Employee Code</dt>
+        <dd><%= current_user.code %></dd>
+        <dt>Email</dt>
+        <dd><%= current_user.email %></dd>
+      </dl>
+    </div>
+  </main>
+</div>
