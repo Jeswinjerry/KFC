@@ -1,8 +1,0 @@
-/log/*
-/tmp/*
-/storage/*
-/node_modules
-/.env
-/db/*.sqlite3
-/public/assets
-.byebug_history
