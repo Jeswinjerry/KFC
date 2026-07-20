@@ -918,3 +918,39 @@ Processing by HomeController#show as TURBO_STREAM
 Completed 200 OK in 8ms (Views: 4.7ms | ActiveRecord: 0.2ms | Allocations: 3471)
 
 
+Started GET "/" for 127.0.0.1 at 2026-07-19 13:54:24 +0530
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.4ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+Redirected to http://127.0.0.1:3000/login
+Filter chain halted as :require_login rendered or redirected
+Completed 302 Found in 24ms (ActiveRecord: 0.0ms | Allocations: 1849)
+
+
+Started GET "/login" for 127.0.0.1 at 2026-07-19 13:54:24 +0530
+Processing by SessionsController#new as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering sessions/new.html.erb within layouts/application
+  Rendered sessions/new.html.erb within layouts/application (Duration: 7.4ms | Allocations: 1417)
+  Rendered shared/_flash.html.erb (Duration: 1.8ms | Allocations: 187)
+  Rendered layout layouts/application.html.erb (Duration: 16.1ms | Allocations: 2544)
+Completed 200 OK in 44ms (Views: 26.7ms | ActiveRecord: 0.0ms | Allocations: 5826)
+
+
+Started GET "/" for 127.0.0.1 at 2026-07-20 09:56:34 +0530
+  [1m[36mActiveRecord::SchemaMigration Pluck (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC[0m
+Processing by HomeController#index as HTML
+Redirected to http://127.0.0.1:3000/login
+Filter chain halted as :require_login rendered or redirected
+Completed 302 Found in 11ms (ActiveRecord: 0.0ms | Allocations: 1998)
+
+
+Started GET "/login" for 127.0.0.1 at 2026-07-20 09:56:34 +0530
+Processing by SessionsController#new as HTML
+  Rendering layout layouts/application.html.erb
+  Rendering sessions/new.html.erb within layouts/application
+  Rendered sessions/new.html.erb within layouts/application (Duration: 4.6ms | Allocations: 1406)
+  Rendered shared/_flash.html.erb (Duration: 1.1ms | Allocations: 187)
+  Rendered layout layouts/application.html.erb (Duration: 8.6ms | Allocations: 2533)
+Completed 200 OK in 23ms (Views: 13.6ms | ActiveRecord: 0.0ms | Allocations: 5780)
+
+
